@@ -67,6 +67,8 @@ Two comparative benchmarks (Adobe FY2024 and CLEAR Outcomes) produced the follow
 
 **Finding:** MMVE did not demonstrate an accuracy gain over the best individual evaluator on these tasks. Both benchmarks reached a ceiling, so these results do not establish general equivalence or ineffectiveness. This project demonstrates multi-model orchestration, experimental design, evaluation methodology and transparent reporting of negative results. The comparative findings are exploratory; provider metrics and experimental controls have documented limitations.
 
+**[Read the full MMVE research report (PDF)](MMVE_Research_Report_EN.pdf)**
+
 ## Evaluation Capabilities
 
 The system is designed to support factual accuracy assessment, detection of unsupported or contradicted statements, numerical and logical consistency checks, primary-source prioritization, evidence-quality assessment, contradiction detection, adversarial reasoning, uncertainty management, and transparent reporting. Verification depth can be adapted to the complexity and consequence of the question.
