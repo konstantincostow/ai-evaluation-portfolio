@@ -35,6 +35,22 @@ flowchart TD
 - Demonstrated structured claim assessment, evidence qualification, and limitation reporting.
 - Produced a documented foundation for future repeatable evaluation and benchmarking.
 
+## Multi-Model Verification Engine (MMVE)
+
+A separate exploratory research project examining evidence-led cross-model verification. MMVE uses five agents: a lightweight orchestrator, three independent GPT, Claude and Gemini evaluators, and a final GPT-based verifier. It was deployed on a VPS with isolated evaluation contexts, parallel execution, report-integrity checks, quota handling and technical logging.
+
+Two comparative benchmarks (Adobe FY2024 and CLEAR Outcomes) produced the following results:
+
+| Configuration | Correct verdicts | Combined elapsed time |
+| --- | ---: | ---: |
+| GPT SOL | 44/44 | 39.8 min |
+| Claude Opus | 44/44 | 7.1 min |
+| Gemini | 43/44 | 18.6 min |
+| Independent SOL control | 44/44 | 14.7 min |
+| **MMVE** | **44/44** | **60.9 min** |
+
+**Finding:** MMVE did not demonstrate an accuracy gain over the best individual evaluator on these tasks. Both benchmarks reached a ceiling, so these results do not establish general equivalence or ineffectiveness. This project demonstrates multi-model orchestration, experimental design, evaluation methodology and transparent reporting of negative results. The comparative findings are exploratory; provider metrics and experimental controls have documented limitations.
+
 ## Evaluation Capabilities
 
 The system is designed to support factual accuracy assessment, detection of unsupported or contradicted statements, numerical and logical consistency checks, primary-source prioritization, evidence-quality assessment, contradiction detection, adversarial reasoning, uncertainty management, and transparent reporting. Verification depth can be adapted to the complexity and consequence of the question.
