@@ -35,6 +35,22 @@ flowchart TD
 - Demonstrated structured claim assessment, evidence qualification, and limitation reporting.
 - Produced a documented foundation for future repeatable evaluation and benchmarking.
 
+## Research Quality Benchmark (RQB)
+
+Experimental comparison of SOL Baseline and SOL enhanced with a structured Research Protocol and specialized Research Skills.
+
+| Metric | Observed result |
+| --- | ---: |
+| Mean research-quality score | 98.33 vs. 99.00 (+0.67 points) |
+| Elapsed time | +5.3% |
+| Input tokens | +21.5% |
+| API calls | −12.0% |
+| Tool calls | −16.9% |
+
+The three scored historical comparisons did not demonstrate a consistent quality improvement sufficient to justify further development of this approach. These are descriptive results from a small exploratory sample; the fourth experiment was not included in the scored comparison.
+
+**[Read the full research report (PDF)](Research_Quality_Benchmark_SOL_Skills_Report_EN.pdf)**
+
 ## Multi-Model Verification Engine (MMVE)
 
 A separate exploratory research project examining evidence-led cross-model verification. MMVE uses five agents: a lightweight orchestrator, three independent GPT, Claude and Gemini evaluators, and a final GPT-based verifier. It was deployed on a VPS with isolated evaluation contexts, parallel execution, report-integrity checks, quota handling and technical logging.
